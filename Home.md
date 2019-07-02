@@ -1,6 +1,6 @@
-### Bem vindo API Wiki SIPPulse.
+# Bem vindo API Wiki SIPPulse.
 
-# Operações da API:
+### Operações da API:
 
 Inserir usuário: SubscriberWS 
 
