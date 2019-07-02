@@ -14,7 +14,7 @@ PORT: Porta de acesso ao serviço. Geralmente utilizamos a porta 8080.
 Parâmetros:
 
 | Parâmetros    | Tipo    | Descrição | Mandatório |
----------------------------------------------------
+|---------------|:-------:|:---------:|-----------:|
 |username       |String   |
 |domain         |String   |
 |password       |String   |
