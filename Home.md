@@ -6,6 +6,7 @@ Recomendamos o uso do [**SOAPUI**](https://www.soapui.org/downloads/soapui.html)
 
 Para que a integração funcione não é necessário nenhuma intervenção do Suporte no sistema. É necessário criar um usuário nele.
 
+![](https://github.com/sippulse/soapapi/blob/master/images/integracao.png)
 
 As nos exemplos de código usamos a library zeep no Python e a library soap no NodeJS.
 
