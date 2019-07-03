@@ -9,7 +9,21 @@ PORT: Porta de acesso ao serviço. Geralmente utilizamos a porta 8080.
 
 Parâmetros:
 
-| Parâmetros          | Tipo    | Descrição                                                         | Mandatorio      | 
-|---------------------|:-------:|:-----------------------------------------------------------------:|----------|
-|username             |String   | Username do assinante                                             | SIM      |
-|domain               |String   | Domínio do assinante(Recuperar via serviço DomainWS               | SIM      |
+| Parâmetro           | Tipo          | Descrição                                                                            
+| Requerido | 
+
+|:---------------------|:---------------|:---------------------------------------------------------------------------------------------------|:-----------:| 
+
+| accountCode         | String        | Account Code do assinante que possui o Did.                                                       | SIM       | 
+
+| aliasUsername       | String        | Número do Did que será utilizado na rede pública. Ex: 1130258080.                                 | SIM       | 
+
+| username            | String        | Usuário de destino de entrega da chamada ao Did.                                                  | SIM       | 
+
+| domain              | String        | Domínio de destino de entrega da chamada ao Did.                                                  | SIM       | 
+
+| monthlySubscription | Double        | Valor da mensalidade do Did, caso exista.                                                         | NÃO       | 
+
+| reverseBilling      | Boolean       | Flag que ativa a bilhetagem reversa. Utilizado apenas para números 0800.                          | NÃO       | 
+
+| principal           | UserPrincipal | Objeto que contém as credenciais de acesso de um administrador do sistema (descrito mais abaixo). | SIM       | 
