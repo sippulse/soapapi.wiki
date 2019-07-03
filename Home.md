@@ -20,3 +20,5 @@ Inserir usuário: [**SubscriberWS**](https://github.com/sippulse/soapapi/wiki/In
 Exemplo de código: [**Here**](https://github.com/sippulse/soapapi/blob/master/python3-code/api_insert_subscriber.py)
 
 Inserir Número Entrante (DID): [**DidWS**](https://github.com/sippulse/soapapi/wiki/insertDid)
+
+Adicionar Alias de Assinante: [**DBAliases**](https://github.com/sippulse/soapapi/wiki/insertDBAliases)
