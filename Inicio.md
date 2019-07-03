@@ -33,15 +33,15 @@ Parâmetros:
 |address              |String   | Endereço do Assinante                                             | NÃO      |
 |number               |String   | Número do Endereço do Assinante                                   | NÃO      |
 |complement           |String   | Complemento do Endereço do Assinante                              | NÃO      |            
-|quarter              |String   | Bairro do Endereço do Assinante
-|city                 |String   | Cidade do Endereço do Assinante
-|state                |String   | Estado do Endereço do Assinante
-|zip                  |String   | CEP do Endereço do Assinante
-|phone                |String   | Telefone de Contato do Assinante
-|mobile               |String   |
-|voicemailPassword    |String   | 
-|resellerBillingType
-|resellerMarckup
+|quarter              |String   | Bairro do Endereço do Assinante                                   | NÃO      |   
+|city                 |String   | Cidade do Endereço do Assinante                                   | NÃO      |
+|state                |String   | Estado do Endereço do Assinante                                   | NÃO      |
+|zip                  |String   | CEP do Endereço do Assinante                                      | NÃO      |
+|phone                |String   | Telefone de Contato do Assinante                                  | NÃO      |
+|mobile               |String   | Telefone Celular de Contato do Assinante                          | NÃO      |
+|voicemailPassword    |String   | Senha para o serviço de correio de voz                            | NÃO      |
+|resellerBillingType  |String   | Tipo de bilhetagem. 0 Markup / 1 Plano de tarifas Default 0.      | NÃO      |
+|resellerMarkup       |Double   | 
 |resellerRateplanId
 |rpid
 |callFwd
