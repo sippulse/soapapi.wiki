@@ -14,25 +14,25 @@ PORT: Porta de acesso ao serviço. Geralmente utilizamos a porta 8080.
 Parâmetros:
 
 | Parâmetros          | Tipo    | Descrição                                                         | Mandatório |
-|---------------------|:-------:|:-----------------------------------------------------------------:|-----------:|
-|username             |String   | Username do assinante                                             | SIM        |
-|domain               |String   | Domínio do assinante(Recuperar via serviço DomainWS               | SIM        |
-|password             |String   | Senha do Assinante                                                | SIM        |
-|profile              |String   | Perfil do assinante do sistema(recuperar via ProfileWS)           | SIM        |
-|rateplanId           |Integer  | Identificador do plano de tarifas do assinante                    | SIM        |
-|emailAddress         |String   | E-mail do assinante                                               | SIM        |
-|countryCode          |String   | Código de País                                                    | SIM        |
-|areaCode             |String   | Código de área ou Código Nacional CN                              | SIM        |
-|callLimit            |Integer  | Limite de chamadas simultâneas                                    | SIM        |
-|voicemail            |boolean  | Correio de voz ativo ou não                                       | SIM        |
-|resellerId           |Integer  | Id da revenda associada ao assinante. Caso não existir passar 0   | SIM        |
-|contractNumber       |String   | Numero de contrato do assinante                                   | NÃO        |
-|firstName            |String   | Nome do Assinante                                                 | NÃO        |
-|lastName             |String   | Sobrenome do assinante                                            | NÃO        |
-|document             |String   | Número do Documento do Assinante. Normalmente o CPF               | NÃO        |
-|address              |String   | Endereço do Assinante                                             | NÃO        |
-|number               |String   | Número do Endereço do Assinante                                   | NÃO        |
-|complement           |String   | Complemento do Endereço do Assinante                              | NÃO        |            
+|---------------------|:-------:|:-----------------------------------------------------------------:|---------:|
+|username             |String   | Username do assinante                                             | SIM      |
+|domain               |String   | Domínio do assinante(Recuperar via serviço DomainWS               | SIM      |
+|password             |String   | Senha do Assinante                                                | SIM      |
+|profile              |String   | Perfil do assinante do sistema(recuperar via ProfileWS)           | SIM      |
+|rateplanId           |Integer  | Identificador do plano de tarifas do assinante                    | SIM      |
+|emailAddress         |String   | E-mail do assinante                                               | SIM      |
+|countryCode          |String   | Código de País                                                    | SIM      |
+|areaCode             |String   | Código de área ou Código Nacional CN                              | SIM      |
+|callLimit            |Integer  | Limite de chamadas simultâneas                                    | SIM      |
+|voicemail            |boolean  | Correio de voz ativo ou não                                       | SIM      |
+|resellerId           |Integer  | Id da revenda associada ao assinante. Caso não existir passar 0   | SIM      |
+|contractNumber       |String   | Numero de contrato do assinante                                   | NÃO      |
+|firstName            |String   | Nome do Assinante                                                 | NÃO      |
+|lastName             |String   | Sobrenome do assinante                                            | NÃO      |
+|document             |String   | Número do Documento do Assinante. Normalmente o CPF               | NÃO      |
+|address              |String   | Endereço do Assinante                                             | NÃO      |
+|number               |String   | Número do Endereço do Assinante                                   | NÃO      |
+|complement           |String   | Complemento do Endereço do Assinante                              | NÃO      |            
 |quarter              |String   | Bairro do Endereço do Assinante
 |city                 |String   | Cidade do Endereço do Assinante
 |state                |String   | Estado do Endereço do Assinante
