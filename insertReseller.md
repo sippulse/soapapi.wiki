@@ -10,7 +10,7 @@ PORT: Porta de acesso ao serviço. Geralmente utilizamos a porta 8080.
 Parâmetros:
 
 | Parâmetro | Tipo | Descrição | Requerido |                                                                                         
-|:----------|:---------------|:---------------------------------------------------------------------------------------------------|:-----------:| 
+|:----------|:---------------|:---------------------------------------------------------------------------------------------------|:------------| 
 | domain    | String        | Domínio da revenda. | SIM       |                                                                               
 | name      | String        | Nome da Revenda.    | SIM       |                                                                              
 | manager   | String        | Nome do responsável pela Revenda   | SIM       |                                                               
