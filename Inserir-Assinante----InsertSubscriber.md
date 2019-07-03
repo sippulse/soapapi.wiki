@@ -22,6 +22,7 @@ Parâmetros:
 |callLimit            |Integer  | Limite de chamadas simultâneas                                    | SIM      |
 |voicemail            |boolean  | Correio de voz ativo ou não                                       | SIM      |
 |resellerId           |Integer  | Id da revenda associada ao assinante. Caso não existir passar 0   | SIM      |
+|passwordPortal       |String   | String da senha do password do portal                             | SIM      |
 |contractNumber       |String   | Numero de contrato do assinante                                   | NÃO      |
 |firstName            |String   | Nome do Assinante                                                 | NÃO      |
 |lastName             |String   | Sobrenome do assinante                                            | NÃO      |
