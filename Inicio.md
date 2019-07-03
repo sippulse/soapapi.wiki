@@ -14,7 +14,7 @@ PORT: Porta de acesso ao serviço. Geralmente utilizamos a porta 8080.
 Parâmetros:
 
 | Parâmetros          | Tipo    | Descrição                                                         | Req      | 
-|---------------------|:-------:|:-----------------------------------------------------------------:|------- -:|
+|---------------------|:-------:|:-----------------------------------------------------------------:|----------|
 |username             |String   | Username do assinante                                             | SIM      |
 |domain               |String   | Domínio do assinante(Recuperar via serviço DomainWS               | SIM      |
 |password             |String   | Senha do Assinante                                                | SIM      |
