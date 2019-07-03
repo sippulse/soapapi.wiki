@@ -10,7 +10,7 @@ PORT: Porta de acesso ao serviço. Geralmente utilizamos a porta 8080.
 Parâmetros:
 
 | Parâmetro            | Tipo          | Descrição                                 | Requerido   |   
-|:---------------------|:--------------|-------------------------------------------|:------------| 
+|:---------------------|:--------------|:------------------------------------------|:------------| 
 | accountCode          | String        | Conta do assinante que possui o Did.      | SIM         |
 | aliasUsername        | String        | Número recebido da operadora. E164 ou N10 | SIM         |                             
 | username             | String        | Usuário associado ao DID.                 | SIM         |                                         
