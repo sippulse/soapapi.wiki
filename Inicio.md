@@ -1,5 +1,13 @@
 # WebService SIPPulse PCRT 
 
-###Operações da API:
+O WebService da SIPPulse funciona baseado no padrão [**SOAP**](https://pt.wikipedia.org/wiki/SOAP) sendo assim é necessário por parte do cliente que seu sistema seja integrado falando SOAP diretamente com o servidor de aplicação da SIPPulse.
 
-Inserir usuário: SubscriberWS
+Recomendamos o uso do [**SOAPUI**](https://www.soapui.org/downloads/soapui.html) para testes da API, ou qualquer biblioteca que fale **SOAP**.
+
+As nos exemplos de código usamos a library zeep no Python e a library soap no NodeJS.
+
+As requisições são mediadas através da porta 8080 e a lista de operações disponíveis na API encontra se abaixo.
+
+### Operações da API:
+
+Inserir usuário: [**SubscriberWS**](https://github.com/sippulse/soapapi/wiki/Inserir-Assinante---InsertSubscriber)
