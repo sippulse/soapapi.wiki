@@ -15,7 +15,7 @@ Parâmetros:
 |domain               |String   | Domínio do assinante(Recuperar via serviço DomainWS               | SIM      |
 |password             |String   | Senha do Assinante                                                | SIM      |
 |profile              |String   | Perfil do assinante do sistema(recuperar via ProfileWS)           | SIM      |
-|rateplanId           |Integer  | Identificador do plano de tarifas do assinante                    | SIM      |
+|ratePlanId           |Integer  | Identificador do plano de tarifas do assinante                    | SIM      |
 |emailAddress         |String   | E-mail do assinante                                               | SIM      |
 |countryCode          |String   | Código de País                                                    | SIM      |
 |areaCode             |String   | Código de área ou Código Nacional CN                              | SIM      |
