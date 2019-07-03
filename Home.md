@@ -24,3 +24,5 @@ Inserir Número Entrante (DID): [**DidWS**](https://github.com/sippulse/soapapi/
 Adicionar Alias de Assinante (DBAliases): [**DBAliases**](https://github.com/sippulse/soapapi/wiki/insertDBAliases)
 
 Incluir uma nova Revenda (Reseller): [**Reseller**](https://github.com/sippulse/soapapi/wiki/insertReseller)
+
+Incluir um novo número na whitelist do assinante: [**WhiteList**](https://github.com/sippulse/soapapi/wiki/insertWhiteList)
