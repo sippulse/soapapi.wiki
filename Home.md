@@ -4,6 +4,9 @@ O WebService da SIPPulse funciona baseado no padrão [**SOAP**](https://pt.wikip
 
 Recomendamos o uso do [**SOAPUI**](https://www.soapui.org/downloads/soapui.html) para testes da API, ou qualquer biblioteca que fale **SOAP**.
 
+Para que a integração funcione não é necessário nenhuma intervenção do Suporte no sistema. É necessário criar um usuário nele.
+
+
 As nos exemplos de código usamos a library zeep no Python e a library soap no NodeJS.
 
 As requisições são mediadas através da porta 8080 e a lista de operações disponíveis na API encontra se abaixo.
