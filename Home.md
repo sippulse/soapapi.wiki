@@ -32,11 +32,11 @@ Parâmetros:
 |address              |String   | Endereço do Assinante                                   | NÃO        |
 |number               |String   | Número do Endereço do Assinante                         | NÃO        |
 |complement           |String   | Complemento do Endereço do Assinante                
-|quarter              |String   |
-|city                 |String   |
-|state                |String   |
-|zip                  |String   |
-|phone                |String   |
+|quarter              |String   | Bairro do Endereço do Assinante
+|city                 |String   | Cidade do Endereço do Assinante
+|state                |String   | Estado do Endereço do Assinante
+|zip                  |String   | CEP do Endereço do Assinate
+|phone                |String   | Telefone de Contato do Assinante
 |mobile               |String   |
 |voicemailPassword
 |resellerId
