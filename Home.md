@@ -21,6 +21,6 @@ Exemplo de código: [**Here**](https://github.com/sippulse/soapapi/blob/master/p
 
 Inserir Número Entrante (DID): [**DidWS**](https://github.com/sippulse/soapapi/wiki/insertDid)
 
-Adicionar Alias de Assinante: [**DBAliases**](https://github.com/sippulse/soapapi/wiki/insertDBAliases)
+Adicionar Alias de Assinante (DBAliases): [**DBAliases**](https://github.com/sippulse/soapapi/wiki/insertDBAliases)
 
-https://github.com/sippulse/soapapi/wiki/insertReseller
+Incluir uma nova Revenda (Reseller): [**Reseller**](https://github.com/sippulse/soapapi/wiki/insertReseller)
