@@ -74,3 +74,5 @@ Ativar o recurso de geração de estatísticas diárias: [**Ativar Geração de 
 Bloquear o recurso de geração de estatísticas diárias: [**Bloquear Geração de Estatísticas Diárias**](https://github.com/sippulse/soapapi/wiki/blockDailyStatistics)
 
 Adicionar créditos na conta: [**Adicionar Créditos para Assinantes**](https://github.com/sippulse/soapapi/wiki/addCredit)
+
+Incluir um assinante: [**Incluir Novos Assinantes**](https://github.com/sippulse/soapapi/wiki/insertSubscriber)
