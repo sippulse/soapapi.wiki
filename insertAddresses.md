@@ -1,4 +1,4 @@
-Inserir usuário: SubscriberWS 
+Listar as autenticações por IP: Addresses
 
 URL de Serviço
 
