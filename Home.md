@@ -68,3 +68,5 @@ Desbloquear o recebimento de chamadas anônimas: [**Desbloquear Chamadas Anônim
 Ativar o recurso de ocultação de topologia para chamadas realizadas: [**Ativar Ocultação de Topologia**](https://github.com/sippulse/soapapi/wiki/activateTopologyHiding)
 
 Inativar o recurso de ocultação de topologia para chamadas realizadas: [**Bloquear Ocultação de Topologia**](https://github.com/sippulse/soapapi/wiki/blockTopologyHiding)
+
+Ativar o recurso de geração de estatísticas diárias: [**Ativar Geração de Estatísticas Diárias**](https://github.com/sippulse/soapapi/wiki/activateDailyStatistics)
