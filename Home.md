@@ -86,3 +86,5 @@ Trocar a senha de um assinante: [**Trocar senha de Assinantes**](https://github.
 Trocar o profile de um assinante: [**Trocar Profile do Assinante**](https://github.com/sippulse/soapapi/wiki/changeProfile)
 
 Remover um assinante: [**Remover Assinante**](https://github.com/sippulse/soapapi/wiki/removeSubscriber)
+
+Consultar senha de um assinante: [**Consultar Senha do Assinante**](https://github.com/sippulse/soapapi/wiki/retrievePassword)
