@@ -1,4 +1,4 @@
-Inserir usuário: SubscriberWS 
+Excluir uma Tarifa de Venda: Rate
 
 URL de Serviço
 
