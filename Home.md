@@ -41,6 +41,6 @@ Listar os profiles associados a um domínio: [**ProfileWS**](https://github.com/
 
 Ativar um assinante dentro da plataforma: [**Ativar Assinantes**](https://github.com/sippulse/soapapi/wiki/activateSubscriber)
 
-Desativar um assinante dentro da plataforma: [**Desativar Assinantes**](https://github.com/sippulse/soapapi/wiki/blockSubscriber)
+Desativar um assinante: [**Desativar Assinantes**](https://github.com/sippulse/soapapi/wiki/blockSubscriber)
 
 Desativar o aviso de saldo baixo: [**Desativar Notificação de Saldo Baixo**](https://github.com/sippulse/soapapi/wiki/blockLowCreditNotification)
