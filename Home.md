@@ -37,4 +37,4 @@ Inserir um novo huntgroup: [**HuntGroups**](https://github.com/sippulse/soapapi/
 
 Listar os domínios ativos: [**DomainWS**](https://github.com/sippulse/soapapi/wiki/listDomains)
 
-listar os profiles associados a um domínio: [**ProfileWS**](https://github.com/sippulse/soapapi/wiki/listProfilesByDomain)
+Listar os profiles associados a um domínio: [**ProfileWS**](https://github.com/sippulse/soapapi/wiki/listProfilesByDomain)
