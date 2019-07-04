@@ -30,3 +30,5 @@ Incluir um novo número na whitelist: [**WhiteList**](https://github.com/sippuls
 Incluir um Plano de Tarifas: [**RatePlan**](https://github.com/sippulse/soapapi/wiki/insertRatePlan)
 
 Excluir uma Tarifa de Venda: [**Rate**](https://github.com/sippulse/soapapi/wiki/insertRates)
+
+Listar as autenticações por IP: [**Addresses**](https://github.com/sippulse/soapapi/wiki/insertAddresses)
