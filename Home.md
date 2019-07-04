@@ -15,7 +15,7 @@ As requisições são mediadas através da porta 8080 e a lista de operações d
 
 ### Operações da API:
 
-Inserir usuário: [**SubscriberWS**](https://github.com/sippulse/soapapi/wiki/Inserir-Subscriber)
+Inserir usuário: [**SubscriberWS**](https://github.com/sippulse/soapapi/wiki/InserirSubscriber)
 
 Exemplo de código: [**Here**](https://github.com/sippulse/soapapi/blob/master/python3-code/api_insert_subscriber.py)
 
