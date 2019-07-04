@@ -11,6 +11,7 @@ Parâmetros:
 
 | Parâmetro | Tipo | Descrição | Requerido |                                                                                       
 |:----------|:-----|:----------|:----------|
-| username   | String         | Username do assinante.                                                                             | SIM       |
-| domain     | String         | Domínio do assinante.                                                                              | SIM       |
-| principal  | UserPrincipal  | Objeto que contém as credenciais de acesso de um administrador do sistema (descrito mais abaixo).  | SIM       |
+| username  | String  | Username do assinante.                                       | SIM       |
+| domain    | String  | Domínio do assinante.                                        | SIM       |
+| value     | Double  | Valor do crédito que será adicionado na conta do assinante.  | SIM       |
+| obs       | String  | Descrição da transação de inclusão de crédito                | SIM       |
