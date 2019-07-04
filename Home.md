@@ -70,3 +70,5 @@ Ativar o recurso de ocultação de topologia para chamadas realizadas: [**Ativar
 Inativar o recurso de ocultação de topologia para chamadas realizadas: [**Bloquear Ocultação de Topologia**](https://github.com/sippulse/soapapi/wiki/blockTopologyHiding)
 
 Ativar o recurso de geração de estatísticas diárias: [**Ativar Geração de Estatísticas Diárias**](https://github.com/sippulse/soapapi/wiki/activateDailyStatistics)
+
+Bloquear o recurso de geração de estatísticas diárias: [**Bloquear Geração de Estatísticas Diárias**](https://github.com/sippulse/soapapi/wiki/blockDailyStatistics)
