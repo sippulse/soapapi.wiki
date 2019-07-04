@@ -1,4 +1,4 @@
-Desativar um assinante dentro da plataforma: Desativar Assinantes
+Desativar um assinante: Desativar Assinantes
 
 URL de Serviço
 
