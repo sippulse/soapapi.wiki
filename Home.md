@@ -60,3 +60,5 @@ Desativar o recebimento de chamadas: [**Desativar Recebimento de Chamadas**](htt
 Bloquear o recebimento de chamadas a cobrar: [**Bloquear Chamadas a Cobrar**](https://github.com/sippulse/soapapi/wiki/blockCollectCalls)
 
 Desbloquear o recebimento de chamadas a cobrar: [**Desbloquear Chamadas a Cobrar**](https://github.com/sippulse/soapapi/wiki/activateCollectCalls)
+
+Bloquear o recebimento de chamadas anônimas: [**Bloquear Chamadas Anônimas**](https://github.com/sippulse/soapapi/wiki/blockAnonymousCalls)
