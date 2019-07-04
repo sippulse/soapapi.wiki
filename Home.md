@@ -44,3 +44,5 @@ Ativar um assinante: [**Ativar Assinantes**](https://github.com/sippulse/soapapi
 Desativar um assinante: [**Desativar Assinantes**](https://github.com/sippulse/soapapi/wiki/blockSubscriber)
 
 Desativar o aviso de saldo baixo: [**Desativar Notificação de Saldo Baixo**](https://github.com/sippulse/soapapi/wiki/blockLowCreditNotification)
+
+Ativar o recurso de chamadas privadas: [**Ativar Chamadas Privadas**](https://github.com/sippulse/soapapi/wiki/activatePrivacyCalls)
