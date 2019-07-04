@@ -78,3 +78,5 @@ Adicionar créditos na conta: [**Adicionar Créditos para Assinantes**](https://
 Incluir um assinante: [**Incluir Novos Assinantes**](https://github.com/sippulse/soapapi/wiki/insertSubscriber)
 
 Alterar os dados de um assinante: [**Alteração de Assinantes**](https://github.com/sippulse/soapapi/wiki/updateSubscriber)
+
+Consultar saldo de um assinante: [**Consultar Saldo do Assinante**](https://github.com/sippulse/soapapi/wiki/retrieveCredit)
