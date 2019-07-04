@@ -36,4 +36,4 @@ Parâmetros:
 | rpid               | String   | Número de Identificação para chamadas originadas pelo Assinante.                                                       | NÃO       |
 | callFwd            | String   | Endereço sip para o serviço siga-me. Ex.: sip:1000@sippulse.com                                                        | NÃO       |
 | fwdBusy            | String   | Endereço sip para o serviço siga-me quando ocupado. Ex.: sip:1000@sippulse.com                                         | NÃO       |
-| noAnswer           | String   | Endereço sip para o serviço siga-me quando não atende. Ex.: sip:1000@sippulse.com  
+| noAnswer           | String   | Endereço sip para o serviço siga-me quando não atende. Ex.: sip:1000@sippulse.com                                      | NÃO       |
