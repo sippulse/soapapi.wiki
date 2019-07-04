@@ -49,4 +49,4 @@ Parâmetros:
 | blockCollectCalls      | boolean  | Define se o bloqueio de recebimento de chamadas ACOBRAR está ativo. Default false. Mecanismo disponível em distro STFC.                                                              | NÃO       |
 | blockAnonymousCalls    | boolean  | Define se o bloqueio de recebimento de chamadas ACOBRAR está ativo. Default false.                                                                                                   | NÃO       |
 | lowCreditNotification  | boolean  | Ativa o recurso de aviso de saldo baixo. Default False.  Mecanismo válido para assinantes que possuem planos PRÉ-PAGO.                                                               | NÃO       |
-| lowCreditLimit         | double   | Valor mínimo de crédito para ativação do mecanismo de aviso. Default 0.0.  
+| lowCreditLimit         | double   | Valor mínimo de crédito para ativação do mecanismo de aviso. Default 0.0. | NÃO       | 
