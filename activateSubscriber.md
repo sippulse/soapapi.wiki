@@ -1,4 +1,4 @@
-Ativar um assinante dentro da plataforma: SubscriberWS
+Ativar um assinante dentro da plataforma: Ativar Assinantes
 
 URL de Serviço
 
