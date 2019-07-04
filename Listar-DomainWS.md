@@ -1,4 +1,4 @@
-Inserir usuário: SubscriberWS 
+Listar os domínios ativos: DomainWS
 
 URL de Serviço
 
