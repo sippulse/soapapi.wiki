@@ -1,4 +1,4 @@
-Inserir usuário: SubscriberWS 
+Inserir um novo huntgroup: HuntGroups
 
 URL de Serviço
 
