@@ -34,3 +34,5 @@ Excluir uma Tarifa de Venda: [**Rate**](https://github.com/sippulse/soapapi/wiki
 Listar as autenticações por IP: [**Addresses**](https://github.com/sippulse/soapapi/wiki/insertAddresses)
 
 Inserir um novo huntgroup: [**HuntGroups**](https://github.com/sippulse/soapapi/wiki/insertHuntGroups)
+
+Listar os domínios ativos: [**DomainWS**](https://github.com/sippulse/soapapi/wiki/DomainWS)
