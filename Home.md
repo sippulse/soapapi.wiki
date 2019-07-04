@@ -32,3 +32,5 @@ Incluir um Plano de Tarifas: [**RatePlan**](https://github.com/sippulse/soapapi/
 Excluir uma Tarifa de Venda: [**Rate**](https://github.com/sippulse/soapapi/wiki/insertRates)
 
 Listar as autenticações por IP: [**Addresses**](https://github.com/sippulse/soapapi/wiki/insertAddresses)
+
+Inserir um novo huntgroup: [**HuntGroups**](https://github.com/sippulse/soapapi/wiki/insertHuntGroups)
