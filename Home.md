@@ -40,3 +40,5 @@ Listar os domínios ativos: [**DomainWS**](https://github.com/sippulse/soapapi/w
 Listar os profiles associados a um domínio: [**ProfileWS**](https://github.com/sippulse/soapapi/wiki/listProfilesByDomain)
 
 Ativar um assinante dentro da plataforma: [**Ativar Assinantes**](https://github.com/sippulse/soapapi/wiki/activateSubscriber)
+
+Desativar um assinante dentro da plataforma: [**Desativar Assinantes**](https://github.com/sippulse/soapapi/wiki/blockSubscriber)
