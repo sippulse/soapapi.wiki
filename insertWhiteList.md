@@ -1,4 +1,4 @@
-Inserir usuário: SubscriberWS 
+Incluir um novo número na whitelist: WhiteList
 
 URL de Serviço
 
