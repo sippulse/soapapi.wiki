@@ -1,4 +1,4 @@
-Inserir usuário: SubscriberWS 
+Incluir um Plano de Tarifas: RatePlan
 
 URL de Serviço
 
