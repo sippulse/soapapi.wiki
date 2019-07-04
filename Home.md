@@ -56,3 +56,5 @@ Desativar a execução de chamadas: [**Desativar Execução de Chamadas**](https
 Ativar o recebimento de chamadas: [**Ativar Recebimento de Chamadas**](https://github.com/sippulse/soapapi/wiki/activateIncommingCalls)
 
 Desativar o recebimento de chamadas: [**Desativar Recebimento de Chamadas**](https://github.com/sippulse/soapapi/wiki/blockIncommingCalls)
+
+Bloquear o recebimento de chamadas a cobrar: [**Bloquear Chamadas a Cobrar**](https://github.com/sippulse/soapapi/wiki/blockCollectCalls)
