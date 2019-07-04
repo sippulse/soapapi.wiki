@@ -1,4 +1,4 @@
-Inserir usuário: SubscriberWS 
+Inserir Número Entrante (DID): DidWS
 
 URL de Serviço
 
