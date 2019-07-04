@@ -50,3 +50,5 @@ Ativar o recurso de chamadas privadas: [**Ativar Chamadas Privadas**](https://gi
 Desativar o recurso de chamadas privadas: [**Desativar Chamadas Privadas**](https://github.com/sippulse/soapapi/wiki/blockPrivacyCalls)
 
 Ativar a execução de chamadas: [**Ativar Execução de Chamadas**](https://github.com/sippulse/soapapi/wiki/activateOutgoingCalls)
+
+Desativar a execução de chamadas: [**Desativar Execução de Chamadas**](https://github.com/sippulse/soapapi/wiki/blockOutgoingCalls)
