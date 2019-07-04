@@ -48,3 +48,5 @@ Desativar o aviso de saldo baixo: [**Desativar Notificação de Saldo Baixo**](h
 Ativar o recurso de chamadas privadas: [**Ativar Chamadas Privadas**](https://github.com/sippulse/soapapi/wiki/activatePrivacyCalls)
 
 Desativar o recurso de chamadas privadas: [**Desativar Chamadas Privadas**](https://github.com/sippulse/soapapi/wiki/blockPrivacyCalls)
+
+Ativar a execução de chamadas: [**Ativar Execução de Chamadas**](https://github.com/sippulse/soapapi/wiki/activateOutgoingCalls)
