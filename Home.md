@@ -84,3 +84,5 @@ Consultar saldo de um assinante: [**Consultar Saldo do Assinante**](https://gith
 Trocar a senha de um assinante: [**Trocar senha de Assinantes**](https://github.com/sippulse/soapapi/wiki/changePassword)
 
 Trocar o profile de um assinante: [**Trocar Profile do Assinante**](https://github.com/sippulse/soapapi/wiki/changeProfile)
+
+Remover um assinante: [**Remover Assinante**](https://github.com/sippulse/soapapi/wiki/removeSubscriber)
