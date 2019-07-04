@@ -1,4 +1,4 @@
-Desativar o aviso de saldo baixo para um assinante dentro da plataforma: Desativar Notificação de Saldo Baixo
+Desativar o aviso de saldo baixo: Desativar Notificação de Saldo Baixo
 
 URL de Serviço
 
