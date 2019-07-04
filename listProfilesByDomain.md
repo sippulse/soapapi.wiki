@@ -1,4 +1,4 @@
-listar os profiles associados a um domínio: ProfileWS
+Listar os profiles associados a um domínio: ProfileWS
 
 URL de Serviço
 
