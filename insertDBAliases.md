@@ -1,4 +1,4 @@
-Inserir usuário: SubscriberWS 
+Adicionar Alias de Assinante (DBAliases): DBAliases
 
 URL de Serviço
 
