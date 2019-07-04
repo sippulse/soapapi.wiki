@@ -19,7 +19,7 @@ Inserir usuário: [**SubscriberWS**](https://github.com/sippulse/soapapi/wiki/In
 
 Exemplo de código: [**Here**](https://github.com/sippulse/soapapi/blob/master/python3-code/api_insert_subscriber.py)
 
-Inserir Número Entrante (DID): [**DidWS**](https://github.com/sippulse/soapapi/wiki/insertDid)
+Inserir Número Entrante (DID): [**DidWS**](https://github.com/sippulse/soapapi/wiki/Inserir-DidWS)
 
 Adicionar Alias de Assinante (DBAliases): [**DBAliases**](https://github.com/sippulse/soapapi/wiki/insertDBAliases)
 
@@ -35,4 +35,4 @@ Listar as autenticações por IP: [**Addresses**](https://github.com/sippulse/so
 
 Inserir um novo huntgroup: [**HuntGroups**](https://github.com/sippulse/soapapi/wiki/insertHuntGroups)
 
-Listar os domínios ativos: [**DomainWS**](https://github.com/sippulse/soapapi/wiki/Inserir-DidWS)
+Listar os domínios ativos: [**DomainWS**](https://github.com/sippulse/soapapi/wiki/Listar-DomainWS)
