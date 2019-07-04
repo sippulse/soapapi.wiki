@@ -1,4 +1,4 @@
-Ativar um assinante dentro da plataforma: Ativar Assinantes
+Ativar um assinante: Ativar Assinantes
 
 URL de Serviço
 
