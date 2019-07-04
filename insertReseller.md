@@ -1,4 +1,4 @@
-Inserir usuário: SubscriberWS 
+Incluir uma nova Revenda (Reseller): Reseller
 
 URL de Serviço
 
