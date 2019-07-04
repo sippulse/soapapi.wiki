@@ -64,3 +64,5 @@ Desbloquear o recebimento de chamadas a cobrar: [**Desbloquear Chamadas a Cobrar
 Bloquear o recebimento de chamadas anônimas: [**Bloquear Chamadas Anônimas**](https://github.com/sippulse/soapapi/wiki/blockAnonymousCalls)
 
 Desbloquear o recebimento de chamadas anônimas: [**Desbloquear Chamadas Anônimas**](https://github.com/sippulse/soapapi/wiki/activateAnonymousCalls)
+
+Ativar o recurso de ocultação de topologia para chamadas realizadas: [**Ativar Ocultação de Topologia**](https://github.com/sippulse/soapapi/wiki/activateTopologyHiding)
