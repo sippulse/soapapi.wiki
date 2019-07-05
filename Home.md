@@ -90,3 +90,5 @@ Remover um assinante: [**Remover Assinante**](https://github.com/sippulse/soapap
 Consultar senha de um assinante: [**Consultar Senha do Assinante**](https://github.com/sippulse/soapapi/wiki/retrievePassword)
 
 Recuperar os dados de um assinante: [**Recuperar Dados do Assinante**](https://github.com/sippulse/soapapi/wiki/retrieveSubscriber)
+
+Alterar os dados de bilhetagem de um assinante: [**Alteração de Dados de Bilhetagem do Assinante**](https://github.com/sippulse/soapapi/wiki/updateSubscriberBillingInfo)
