@@ -92,3 +92,5 @@ Consultar senha de um assinante: [**Consultar Senha do Assinante**](https://gith
 Recuperar os dados de um assinante: [**Recuperar Dados do Assinante**](https://github.com/sippulse/soapapi/wiki/retrieveSubscriber)
 
 Alterar os dados de bilhetagem de um assinante: [**Alteração de Dados de Bilhetagem do Assinante**](https://github.com/sippulse/soapapi/wiki/updateSubscriberBillingInfo)
+
+Alterar os dados de Classe V de um assinante: [**Alteração de Dados Classe V do Assinante**](https://github.com/sippulse/soapapi/wiki/updateSubscriberClassV)
