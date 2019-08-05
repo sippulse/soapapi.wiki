@@ -8,6 +8,7 @@ IP_SERVER: Endereço do servidor que hospeda o sistema.
 PORT: Porta de acesso ao serviço. Geralmente utilizamos a porta 8080.
 
 Parâmetros:
+
 | Parâmetro | Tipo | Descrição | Requerido |                                                                                       
 |:----------|:-----|:----------|:----------|
 | username  | String        | Username do assinante.                                                                       | SIM       |
