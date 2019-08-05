@@ -98,3 +98,5 @@ Alterar os dados de Classe V de um assinante: [**Alteração de Dados Classe V d
 Alterar os dados de Serviços de um assinante: [**Alteração de Dados de Serviços do Assinante**](https://github.com/sippulse/soapapi/wiki/updateSubscriberServices)
 
 Ativar o voicemail de um assinante: [**Ativar Voicemail do Assinante**](https://github.com/sippulse/soapapi/wiki/activateVoicemail)
+
+Desativar o voicemail de um assinante: [**Desativar Voicemail do Assinante**](https://github.com/sippulse/soapapi/wiki/blockVoicemail)
