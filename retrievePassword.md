@@ -1,4 +1,4 @@
-Consultar senha de um assinante: Consultar Senha do Assinante
+Consultar senha de um assinante: Password
 
 URL de Serviço
 
