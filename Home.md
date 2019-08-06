@@ -112,3 +112,5 @@ Incluir um novo DID associado a um assinante: [**Did**](https://github.com/sippu
 Excluir um DID associado a um assinante: [**Did**](https://github.com/sippulse/soapapi/wiki/deleteDid)
 
 Listar os DID's associados a um assinante: [**ByAcc**](https://github.com/sippulse/soapapi/wiki/listByAcc)
+
+Listar os DID's disponíveis: [**AvailablesNumbers**](https://github.com/sippulse/soapapi/wiki/listAvailablesNumbers)
