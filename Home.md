@@ -102,3 +102,5 @@ Desativar o voicemail de um assinante: [**Desativar Voicemail do Assinante**](ht
 Adicionar um alias a um assinante: [**Adicionar Alias de Assinante**](https://github.com/sippulse/soapapi/wiki/insertDBAliases)
 
 Remover um alias a um assinante: [**Remover Alias de Assinante**](https://github.com/sippulse/soapapi/wiki/deleteDBAliases)
+
+Recuperar as informações de quota diária de um assinante: [**Recuperar Quota Diária**](https://github.com/sippulse/soapapi/wiki/retrieveDailyQuota)
