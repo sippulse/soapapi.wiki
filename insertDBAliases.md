@@ -1,4 +1,4 @@
-Adicionar um alias a um assinante: Adicionar Alias de Assinante
+Adicionar um alias a um assinante: DBAliases
 
 URL de Serviço
 
