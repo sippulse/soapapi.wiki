@@ -1,4 +1,4 @@
-Bloquear o recebimento de chamadas a cobrar: Bloquear Chamadas a Cobrar
+Bloquear o recebimento de chamadas a cobrar: CollectCalls
 
 URL de Serviço
 
