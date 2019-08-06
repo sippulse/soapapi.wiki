@@ -1,4 +1,4 @@
-Desativar um assinante: Desativar Assinantes
+Desativar um assinante: Subscriber
 
 URL de Serviço
 
