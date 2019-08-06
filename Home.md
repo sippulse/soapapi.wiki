@@ -120,3 +120,5 @@ Excluir uma Revenda: [**Reseller**](https://github.com/sippulse/soapapi/wiki/del
 Listar as Revendas de um domínio: [**ByDomain**](https://github.com/sippulse/soapapi/wiki/listByDomain)
 
 Adicionar créditos na conta de uma revenda: [**ResellerCredit**](https://github.com/sippulse/soapapi/wiki/addResellerCredit)
+
+Mostrar saldo de uma revenda: [**ResellerCredit**](https://github.com/sippulse/soapapi/wiki/retrieveResellerCredit)
