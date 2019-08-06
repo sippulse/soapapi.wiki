@@ -1,4 +1,4 @@
-Alterar os dados de um assinante: Alteração de Assinantes
+Alterar os dados de um assinante: Subscriber
 
 URL de Serviço
 
