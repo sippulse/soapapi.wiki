@@ -1,4 +1,4 @@
-Remover um alias a um assinante: Remover Alias de Assinante
+Remover um alias a um assinante: DBAliases
 
 URL de Serviço
 
