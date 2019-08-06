@@ -1,4 +1,4 @@
-Desbloquear o recebimento de chamadas anônimas: Desbloquear Chamadas Anônimas
+Desbloquear o recebimento de chamadas anônimas: AnonymousCalls
 
 URL de Serviço
 
