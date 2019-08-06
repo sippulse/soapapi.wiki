@@ -1,4 +1,4 @@
-Ativar o recurso de chamadas privadas: Ativar Chamadas Privadas
+Ativar o recurso de chamadas privadas: PrivacyCalls
 
 URL de Serviço
 
