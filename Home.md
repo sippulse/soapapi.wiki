@@ -19,8 +19,6 @@ Inserir usuário: [**SubscriberWS**](https://github.com/sippulse/soapapi/wiki/In
 
 Exemplo de código: [**Here**](https://github.com/sippulse/soapapi/blob/master/python3-code/api_insert_subscriber.py)
 
-Incluir um Plano de Tarifas: [**RatePlan**](https://github.com/sippulse/soapapi/wiki/insertRatePlan)
-
 Excluir uma Tarifa de Venda: [**Rate**](https://github.com/sippulse/soapapi/wiki/insertRates)
 
 Listar as autenticações por IP: [**Addresses**](https://github.com/sippulse/soapapi/wiki/insertAddresses)
@@ -126,3 +124,7 @@ Incluir um novo número na whitelist do assinante: [**WhiteList**](https://githu
 Excluir um número da lista whitelist do assinante: [**WhiteList**](https://github.com/sippulse/soapapi/wiki/deleteWhiteList)
 
 Listar os WhiteList's  associados a um assinante: [**WhiteList**](https://github.com/sippulse/soapapi/wiki/listWhiteList)
+
+Listar o Plano de Tarifas associados a um domínio: [**RatePlan**](https://github.com/sippulse/soapapi/wiki/listRatePlansByDomain)
+
+Incluir um Plano de Tarifas associados a um domínio: [**RatePlan**](https://github.com/sippulse/soapapi/wiki/insertRatePlan)
