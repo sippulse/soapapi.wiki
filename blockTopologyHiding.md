@@ -1,4 +1,4 @@
-Inativar o recurso de ocultação de topologia para chamadas realizadas: Bloquear Ocultação de Topologia
+Inativar o recurso de ocultação de topologia para chamadas realizadas: TopologyHiding
 
 URL de Serviço
 
