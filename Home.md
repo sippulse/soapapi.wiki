@@ -19,8 +19,6 @@ Inserir usuário: [**SubscriberWS**](https://github.com/sippulse/soapapi/wiki/In
 
 Exemplo de código: [**Here**](https://github.com/sippulse/soapapi/blob/master/python3-code/api_insert_subscriber.py)
 
-Incluir um novo número na whitelist: [**WhiteList**](https://github.com/sippulse/soapapi/wiki/insertWhiteList)
-
 Incluir um Plano de Tarifas: [**RatePlan**](https://github.com/sippulse/soapapi/wiki/insertRatePlan)
 
 Excluir uma Tarifa de Venda: [**Rate**](https://github.com/sippulse/soapapi/wiki/insertRates)
@@ -122,3 +120,5 @@ Listar as Revendas de um domínio: [**ByDomain**](https://github.com/sippulse/so
 Adicionar créditos na conta de uma revenda: [**ResellerCredit**](https://github.com/sippulse/soapapi/wiki/addResellerCredit)
 
 Mostrar saldo de uma revenda: [**ResellerCredit**](https://github.com/sippulse/soapapi/wiki/retrieveResellerCredit)
+
+Incluir um novo número na whitelist: [**WhiteList**](https://github.com/sippulse/soapapi/wiki/insertWhiteList)
