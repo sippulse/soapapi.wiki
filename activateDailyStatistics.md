@@ -1,4 +1,4 @@
-Ativar o recurso de geração de estatísticas diárias: Ativar Geração de Estatísticas Diárias
+Ativar o recurso de geração de estatísticas diárias: DailyStatistics
 
 URL de Serviço
 
