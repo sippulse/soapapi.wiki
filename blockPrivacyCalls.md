@@ -1,4 +1,4 @@
-Desativar o recurso de chamadas privadas: Desativar Chamadas Privadas
+Desativar o recurso de chamadas privadas: PrivacyCalls
 
 URL de Serviço
 
