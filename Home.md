@@ -142,3 +142,5 @@ Excluir todas as Tarifas de Venda associadas a um RateId: [**AllRatesByRateId**]
 Listar o Plano de Discagem associado a um domínio: [**DialplansByDomain**](https://github.com/sippulse/soapapi/wiki/listDialplansByDomain)
 
 Adicionar um Account Group: [**AccountGroup**](https://github.com/sippulse/soapapi/wiki/addAccountGroup)
+
+Recuperar um Account Group: [**AccountGroup**](https://github.com/sippulse/soapapi/wiki/retrieveAccountGroup)
