@@ -121,4 +121,6 @@ Adicionar créditos na conta de uma revenda: [**ResellerCredit**](https://github
 
 Mostrar saldo de uma revenda: [**ResellerCredit**](https://github.com/sippulse/soapapi/wiki/retrieveResellerCredit)
 
-Incluir um novo número na whitelist: [**WhiteList**](https://github.com/sippulse/soapapi/wiki/insertWhiteList)
+Incluir um novo número na whitelist do assinante: [**WhiteList**](https://github.com/sippulse/soapapi/wiki/insertWhiteList)
+
+Excluir um número da lista whitelist do assinante: [**WhiteList**](https://github.com/sippulse/soapapi/wiki/deleteWhiteList)
