@@ -11,6 +11,7 @@ Parâmetros:
 
 | Parâmetro | Tipo | Descrição | Requerido |                                                                                       
 |:----------|:-----|:----------|:----------|
-| username   | String         | Username do assinante.                                                                             | SIM       |
-| domain     | String         | Domínio do assinante.                                                                              | SIM       |
-| principal  | UserPrincipal  | Objeto que contém as credenciais de acesso de um administrador do sistema (descrito mais abaixo).  | SIM       |
+| username      | String         | Username do assinante.                                                                             | SIM        |
+| domain        | String         | Domínio do assinante.                                                                              | SIM        |
+| newProfileId  | Integer        | ID do Profile que será definido para o assinante.                                                  | SIM        |
+| principal     | UserPrincipal  | Objeto que contém as credenciais de acesso de um administrador do sistema (descrito mais abaixo).  | SIM        |
