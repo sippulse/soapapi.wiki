@@ -1,4 +1,4 @@
-Recuperar os dados de um assinante: Recuperar Dados do Assinante
+Recuperar os dados de um assinante: Subscriber
 
 URL de Serviço
 
