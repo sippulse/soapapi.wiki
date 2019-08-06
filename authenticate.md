@@ -1,4 +1,4 @@
-Autenticar um assinante da plataforma: Authenticate
+Autenticar um assinante: Authenticate
 
 URL de Serviço
 
