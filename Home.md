@@ -21,7 +21,7 @@ Exemplo de código: [**Here**](https://github.com/sippulse/soapapi/blob/master/p
 
 Inserir Número Entrante (DID): [**DidWS**](https://github.com/sippulse/soapapi/wiki/InserirDidWS)
 
-Incluir uma nova Revenda (Reseller): [**Reseller**](https://github.com/sippulse/soapapi/wiki/insertReseller)
+Incluir uma nova Revenda: [**Reseller**](https://github.com/sippulse/soapapi/wiki/insertReseller)
 
 Incluir um novo número na whitelist: [**WhiteList**](https://github.com/sippulse/soapapi/wiki/insertWhiteList)
 
