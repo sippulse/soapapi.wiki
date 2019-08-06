@@ -1,4 +1,4 @@
-Recuperar as informações de quota diária de um assinante: Recuperar Quota Diária
+Recuperar as informações de quota diária de um assinante: DailyQuota
 
 URL de Serviço
 
