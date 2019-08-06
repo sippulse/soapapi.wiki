@@ -1,4 +1,4 @@
-Recuperar as informações de quota diária de um assinante: ByDomain
+Listar as Revendas de um domínio: ByDomain
 
 URL de Serviço
 
