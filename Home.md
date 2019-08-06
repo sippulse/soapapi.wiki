@@ -37,70 +37,70 @@ Listar os domínios ativos: [**DomainWS**](https://github.com/sippulse/soapapi/w
 
 Listar os profiles associados a um domínio: [**ProfileWS**](https://github.com/sippulse/soapapi/wiki/listProfilesByDomain)
 
-Ativar um assinante: [**Ativar Assinantes**](https://github.com/sippulse/soapapi/wiki/activateSubscriber)
+Ativar um assinante: [**Subscriber**](https://github.com/sippulse/soapapi/wiki/activateSubscriber)
 
-Desativar um assinante: [**Desativar Assinantes**](https://github.com/sippulse/soapapi/wiki/blockSubscriber)
+Desativar um assinante: [**Subscriber**](https://github.com/sippulse/soapapi/wiki/blockSubscriber)
 
-Desativar o aviso de saldo baixo: [**Desativar Notificação de Saldo Baixo**](https://github.com/sippulse/soapapi/wiki/blockLowCreditNotification)
+Desativar o aviso de saldo baixo: [**LowCreditNotification**](https://github.com/sippulse/soapapi/wiki/blockLowCreditNotification)
 
-Ativar o recurso de chamadas privadas: [**Ativar Chamadas Privadas**](https://github.com/sippulse/soapapi/wiki/activatePrivacyCalls)
+Ativar o recurso de chamadas privadas: [**PrivacyCalls**](https://github.com/sippulse/soapapi/wiki/activatePrivacyCalls)
 
-Desativar o recurso de chamadas privadas: [**Desativar Chamadas Privadas**](https://github.com/sippulse/soapapi/wiki/blockPrivacyCalls)
+Desativar o recurso de chamadas privadas: [**PrivacyCalls**](https://github.com/sippulse/soapapi/wiki/blockPrivacyCalls)
 
-Ativar a execução de chamadas: [**Ativar Execução de Chamadas**](https://github.com/sippulse/soapapi/wiki/activateOutgoingCalls)
+Ativar a execução de chamadas: [**OutgoingCalls**](https://github.com/sippulse/soapapi/wiki/activateOutgoingCalls)
 
-Desativar a execução de chamadas: [**Desativar Execução de Chamadas**](https://github.com/sippulse/soapapi/wiki/blockOutgoingCalls)
+Desativar a execução de chamadas: [**OutgoingCalls**](https://github.com/sippulse/soapapi/wiki/blockOutgoingCalls)
 
-Ativar o recebimento de chamadas: [**Ativar Recebimento de Chamadas**](https://github.com/sippulse/soapapi/wiki/activateIncommingCalls)
+Ativar o recebimento de chamadas: [**IncommingCalls**](https://github.com/sippulse/soapapi/wiki/activateIncommingCalls)
 
-Desativar o recebimento de chamadas: [**Desativar Recebimento de Chamadas**](https://github.com/sippulse/soapapi/wiki/blockIncommingCalls)
+Desativar o recebimento de chamadas: [**IncommingCalls**](https://github.com/sippulse/soapapi/wiki/blockIncommingCalls)
 
-Bloquear o recebimento de chamadas a cobrar: [**Bloquear Chamadas a Cobrar**](https://github.com/sippulse/soapapi/wiki/blockCollectCalls)
+Bloquear o recebimento de chamadas a cobrar: [**CollectCalls**](https://github.com/sippulse/soapapi/wiki/blockCollectCalls)
 
-Desbloquear o recebimento de chamadas a cobrar: [**Desbloquear Chamadas a Cobrar**](https://github.com/sippulse/soapapi/wiki/activateCollectCalls)
+Desbloquear o recebimento de chamadas a cobrar: [**CollectCalls**](https://github.com/sippulse/soapapi/wiki/activateCollectCalls)
 
-Bloquear o recebimento de chamadas anônimas: [**Bloquear Chamadas Anônimas**](https://github.com/sippulse/soapapi/wiki/blockAnonymousCalls)
+Bloquear o recebimento de chamadas anônimas: [**AnonymousCalls**](https://github.com/sippulse/soapapi/wiki/blockAnonymousCalls)
 
-Desbloquear o recebimento de chamadas anônimas: [**Desbloquear Chamadas Anônimas**](https://github.com/sippulse/soapapi/wiki/activateAnonymousCalls)
+Desbloquear o recebimento de chamadas anônimas: [**AnonymousCalls**](https://github.com/sippulse/soapapi/wiki/activateAnonymousCalls)
 
-Ativar o recurso de ocultação de topologia para chamadas realizadas: [**Ativar Ocultação de Topologia**](https://github.com/sippulse/soapapi/wiki/activateTopologyHiding)
+Ativar o recurso de ocultação de topologia para chamadas realizadas: [**TopologyHiding**](https://github.com/sippulse/soapapi/wiki/activateTopologyHiding)
 
-Inativar o recurso de ocultação de topologia para chamadas realizadas: [**Bloquear Ocultação de Topologia**](https://github.com/sippulse/soapapi/wiki/blockTopologyHiding)
+Inativar o recurso de ocultação de topologia para chamadas realizadas: [**TopologyHiding**](https://github.com/sippulse/soapapi/wiki/blockTopologyHiding)
 
-Ativar o recurso de geração de estatísticas diárias: [**Ativar Geração de Estatísticas Diárias**](https://github.com/sippulse/soapapi/wiki/activateDailyStatistics)
+Ativar o recurso de geração de estatísticas diárias: [**DailyStatistics**](https://github.com/sippulse/soapapi/wiki/activateDailyStatistics)
 
-Bloquear o recurso de geração de estatísticas diárias: [**Bloquear Geração de Estatísticas Diárias**](https://github.com/sippulse/soapapi/wiki/blockDailyStatistics)
+Bloquear o recurso de geração de estatísticas diárias: [**DailyStatistics**](https://github.com/sippulse/soapapi/wiki/blockDailyStatistics)
 
-Adicionar créditos na conta: [**Adicionar Créditos para Assinantes**](https://github.com/sippulse/soapapi/wiki/addCredit)
+Adicionar créditos na conta: [**Credit**](https://github.com/sippulse/soapapi/wiki/addCredit)
 
-Incluir um assinante: [**Incluir Novos Assinantes**](https://github.com/sippulse/soapapi/wiki/insertSubscriber)
+Incluir um assinante: [**Subscriber**](https://github.com/sippulse/soapapi/wiki/insertSubscriber)
 
-Alterar os dados de um assinante: [**Alteração de Assinantes**](https://github.com/sippulse/soapapi/wiki/updateSubscriber)
+Alterar os dados de um assinante: [**Subscriber**](https://github.com/sippulse/soapapi/wiki/updateSubscriber)
 
-Consultar saldo de um assinante: [**Consultar Saldo do Assinante**](https://github.com/sippulse/soapapi/wiki/retrieveCredit)
+Consultar saldo de um assinante: [**Credit**](https://github.com/sippulse/soapapi/wiki/retrieveCredit)
 
-Trocar a senha de um assinante: [**Trocar senha de Assinantes**](https://github.com/sippulse/soapapi/wiki/changePassword)
+Trocar a senha de um assinante: [**Password**](https://github.com/sippulse/soapapi/wiki/changePassword)
 
-Trocar o profile de um assinante: [**Trocar Profile do Assinante**](https://github.com/sippulse/soapapi/wiki/changeProfile)
+Trocar o profile de um assinante: [**Profile**](https://github.com/sippulse/soapapi/wiki/changeProfile)
 
-Remover um assinante: [**Remover Assinante**](https://github.com/sippulse/soapapi/wiki/removeSubscriber)
+Remover um assinante: [**Subscriber**](https://github.com/sippulse/soapapi/wiki/removeSubscriber)
 
-Consultar senha de um assinante: [**Consultar Senha do Assinante**](https://github.com/sippulse/soapapi/wiki/retrievePassword)
+Consultar senha de um assinante: [**Password**](https://github.com/sippulse/soapapi/wiki/retrievePassword)
 
-Recuperar os dados de um assinante: [**Recuperar Dados do Assinante**](https://github.com/sippulse/soapapi/wiki/retrieveSubscriber)
+Recuperar os dados de um assinante: [**Subscriber**](https://github.com/sippulse/soapapi/wiki/retrieveSubscriber)
 
-Alterar os dados de bilhetagem de um assinante: [**Alteração de Dados de Bilhetagem do Assinante**](https://github.com/sippulse/soapapi/wiki/updateSubscriberBillingInfo)
+Alterar os dados de bilhetagem de um assinante: [**SubscriberBillingInfo**](https://github.com/sippulse/soapapi/wiki/updateSubscriberBillingInfo)
 
-Alterar os dados de Classe V de um assinante: [**Alteração de Dados Classe V do Assinante**](https://github.com/sippulse/soapapi/wiki/updateSubscriberClassV)
+Alterar os dados de Classe V de um assinante: [**SubscriberClassV**](https://github.com/sippulse/soapapi/wiki/updateSubscriberClassV)
 
-Alterar os dados de Serviços de um assinante: [**Alteração de Dados de Serviços do Assinante**](https://github.com/sippulse/soapapi/wiki/updateSubscriberServices)
+Alterar os dados de Serviços de um assinante: [**SubscriberServices**](https://github.com/sippulse/soapapi/wiki/updateSubscriberServices)
 
-Ativar o voicemail de um assinante: [**Ativar Voicemail do Assinante**](https://github.com/sippulse/soapapi/wiki/activateVoicemail)
+Ativar o voicemail de um assinante: [**Voicemail**](https://github.com/sippulse/soapapi/wiki/activateVoicemail)
 
-Desativar o voicemail de um assinante: [**Desativar Voicemail do Assinante**](https://github.com/sippulse/soapapi/wiki/blockVoicemail)
+Desativar o voicemail de um assinante: [**Voicemail**](https://github.com/sippulse/soapapi/wiki/blockVoicemail)
 
-Adicionar um alias a um assinante: [**Adicionar Alias de Assinante**](https://github.com/sippulse/soapapi/wiki/insertDBAliases)
+Adicionar um alias a um assinante: [**DBAliases**](https://github.com/sippulse/soapapi/wiki/insertDBAliases)
 
-Remover um alias a um assinante: [**Remover Alias de Assinante**](https://github.com/sippulse/soapapi/wiki/deleteDBAliases)
+Remover um alias a um assinante: [**DBAliases**](https://github.com/sippulse/soapapi/wiki/deleteDBAliases)
 
-Recuperar as informações de quota diária de um assinante: [**Recuperar Quota Diária**](https://github.com/sippulse/soapapi/wiki/retrieveDailyQuota)
+Recuperar as informações de quota diária de um assinante: [**DailyQuota**](https://github.com/sippulse/soapapi/wiki/retrieveDailyQuota)
