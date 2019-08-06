@@ -1,4 +1,4 @@
-Remover um assinante: Remover Assinante
+Remover um assinante: Subscriber
 
 URL de Serviço
 
