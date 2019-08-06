@@ -1,4 +1,4 @@
-Incluir uma nova Revenda (Reseller): Reseller
+Incluir uma nova Revenda: Reseller
 
 URL de Serviço
 
