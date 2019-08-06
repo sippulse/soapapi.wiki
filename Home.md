@@ -132,3 +132,5 @@ Incluir um Plano de Tarifas associados a um domínio: [**RatePlan**](https://git
 Alterar um Plano de Tarifas associados a um domínio: [**RatePlan**](https://github.com/sippulse/soapapi/wiki/updateRatePlan)
 
 Remover um Plano de Tarifas associados a um domínio: [**RatePlan**](https://github.com/sippulse/soapapi/wiki/removeRatePlan)
+
+Listar as Tarifas de Venda de um domínio: [**RatePlan**](https://github.com/sippulse/soapapi/wiki/listRatesByParams)
