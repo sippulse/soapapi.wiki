@@ -1,4 +1,4 @@
-Ativar o voicemail de um assinante: Ativar Voicemail do Assinante
+Ativar o voicemail de um assinante: Voicemail
 
 URL de Serviço
 
