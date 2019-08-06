@@ -158,3 +158,5 @@ Listar os registros de um assinante: [**UserLocations**](https://github.com/sipp
 Adicionar um registro permanente para um assinante: [**UserLocation**](https://github.com/sippulse/soapapi/wiki/addUserLocation)
 
 Remover um registro permanente para um assinante: [**UserLocation**](https://github.com/sippulse/soapapi/wiki/removeUserLocation)
+
+Listar as autenticações por IP de um assinante: [**Addresses**](https://github.com/sippulse/soapapi/wiki/listAddresses)
