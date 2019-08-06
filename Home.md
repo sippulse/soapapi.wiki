@@ -150,3 +150,5 @@ Remover um Account Group: [**AccountGroup**](https://github.com/sippulse/soapapi
 Autenticar um assinante: [**Authenticate**](https://github.com/sippulse/soapapi/wiki/authenticate)
 
 Trocar a senha de um assinante: [**CustomerPassword**](https://github.com/sippulse/soapapi/wiki/changeCustomerPassword)
+
+Recuperar o crédito atual de um assinante: [**CustomerCredit**](https://github.com/sippulse/soapapi/wiki/retrieveCustomerCredit)
