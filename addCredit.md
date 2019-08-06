@@ -1,4 +1,4 @@
-Adicionar créditos na conta: Adicionar Créditos para Assinantes
+Adicionar créditos na conta: Credit
 
 URL de Serviço
 
