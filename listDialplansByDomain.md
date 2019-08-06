@@ -13,4 +13,3 @@ Parâmetros:
 |:----------|:-----|:----------|:----------|
 | domain     | String         | Domínio do assinante                                                                               | SIM        |
 | principal  | UserPrincipal  | Objeto que contém as credenciais de acesso de um administrador do sistema (descrito mais abaixo).  | SIM        |
-You can now import Markdown table code directly using File/Paste table data... dialog.
