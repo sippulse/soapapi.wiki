@@ -146,3 +146,5 @@ Adicionar um Account Group: [**AccountGroup**](https://github.com/sippulse/soapa
 Recuperar um Account Group: [**AccountGroup**](https://github.com/sippulse/soapapi/wiki/retrieveAccountGroup)
 
 Remover um Account Group: [**AccountGroup**](https://github.com/sippulse/soapapi/wiki/removeAccountGroup)
+
+Autenticar um assinante: [**Authenticate**](https://github.com/sippulse/soapapi/wiki/authenticate)
