@@ -156,3 +156,5 @@ Recuperar o crédito atual de um assinante: [**CustomerCredit**](https://github.
 Listar os registros de um assinante: [**UserLocations**](https://github.com/sippulse/soapapi/wiki/listUserLocations)
 
 Adicionar um registro permanente para um assinante: [**UserLocation**](https://github.com/sippulse/soapapi/wiki/addUserLocation)
+
+Remover um registro permanente para um assinante: [**UserLocation**](https://github.com/sippulse/soapapi/wiki/removeUserLocation)
