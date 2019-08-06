@@ -105,5 +105,4 @@ Remover um alias a um assinante: [**DBAliases**](https://github.com/sippulse/soa
 
 Recuperar as informações de quota diária de um assinante: [**DailyQuota**](https://github.com/sippulse/soapapi/wiki/retrieveDailyQuota)
 
-Alterar as informações de quota diária de um assinante: [**DailyQuota**]
-(https://github.com/sippulse/soapapi/wiki/updateDailyQuota)
+Alterar as informações de quota diária de um assinante: [**DailyQuota**](https://github.com/sippulse/soapapi/wiki/updateDailyQuota)
