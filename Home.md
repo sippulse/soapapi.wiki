@@ -144,3 +144,5 @@ Listar o Plano de Discagem associado a um domínio: [**DialplansByDomain**](http
 Adicionar um Account Group: [**AccountGroup**](https://github.com/sippulse/soapapi/wiki/addAccountGroup)
 
 Recuperar um Account Group: [**AccountGroup**](https://github.com/sippulse/soapapi/wiki/retrieveAccountGroup)
+
+Remover um Account Group: [**AccountGroup**](https://github.com/sippulse/soapapi/wiki/removeAccountGroup)
