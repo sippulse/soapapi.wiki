@@ -110,3 +110,5 @@ Alterar as informações de quota diária de um assinante: [**DailyQuota**](http
 Incluir um novo DID associado a um assinante: [**Did**](https://github.com/sippulse/soapapi/wiki/insertDid)
 
 Excluir um DID associado a um assinante: [**Did**](https://github.com/sippulse/soapapi/wiki/deleteDid)
+
+Listar os DID's associados a um assinante: [**ByAcc**](https://github.com/sippulse/soapapi/wiki/listByAcc)
