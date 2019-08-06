@@ -1,4 +1,4 @@
-Alterar os dados de bilhetagem de um assinante: Alteração de Dados de Bilhetagem do Assinante
+Alterar os dados de bilhetagem de um assinante: SubscriberBillingInfo
 
 URL de Serviço
 
