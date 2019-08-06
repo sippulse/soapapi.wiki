@@ -19,10 +19,6 @@ Inserir usuário: [**SubscriberWS**](https://github.com/sippulse/soapapi/wiki/In
 
 Exemplo de código: [**Here**](https://github.com/sippulse/soapapi/blob/master/python3-code/api_insert_subscriber.py)
 
-Inserir Número Entrante (DID): [**DidWS**](https://github.com/sippulse/soapapi/wiki/InserirDidWS)
-
-Incluir uma nova Revenda: [**Reseller**](https://github.com/sippulse/soapapi/wiki/insertReseller)
-
 Incluir um novo número na whitelist: [**WhiteList**](https://github.com/sippulse/soapapi/wiki/insertWhiteList)
 
 Incluir um Plano de Tarifas: [**RatePlan**](https://github.com/sippulse/soapapi/wiki/insertRatePlan)
@@ -107,6 +103,8 @@ Recuperar as informações de quota diária de um assinante: [**DailyQuota**](ht
 
 Alterar as informações de quota diária de um assinante: [**DailyQuota**](https://github.com/sippulse/soapapi/wiki/updateDailyQuota)
 
+Inserir Número Entrante (DID): [**DidWS**](https://github.com/sippulse/soapapi/wiki/InserirDidWS)
+
 Incluir um novo DID associado a um assinante: [**Did**](https://github.com/sippulse/soapapi/wiki/insertDid)
 
 Excluir um DID associado a um assinante: [**Did**](https://github.com/sippulse/soapapi/wiki/deleteDid)
@@ -114,5 +112,7 @@ Excluir um DID associado a um assinante: [**Did**](https://github.com/sippulse/s
 Listar os DID's associados a um assinante: [**ByAcc**](https://github.com/sippulse/soapapi/wiki/listByAcc)
 
 Listar os DID's disponíveis: [**AvailablesNumbers**](https://github.com/sippulse/soapapi/wiki/listAvailablesNumbers)
+
+Incluir uma nova Revenda: [**Reseller**](https://github.com/sippulse/soapapi/wiki/insertReseller)
 
 Excluir uma Revenda: [**Reseller**](https://github.com/sippulse/soapapi/wiki/deleteReseller)
