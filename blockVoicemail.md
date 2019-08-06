@@ -11,6 +11,5 @@ Parâmetros:
 
 | Parâmetro | Tipo | Descrição | Requerido |                                                                                       
 |:----------|:-----|:----------|:----------|
-| username  | String        | Username do assinante.                                                                       | SIM       |
-| domain    | String        | Domínio do usuário.                                                                               | SIM       |
-| principal | UserPrincipal | Objeto que contém as credenciais de acesso de um administrador do sistema (descrito mais abaixo). | SIM       |
+| dbAliasesId  | Integer        | Identificador do registro a ser excluído.                                                          | SIM        |
+| principal    | UserPrincipal  | Objeto que contém as credenciais de acesso de um administrador do sistema (descrito mais abaixo).  | SIM        |
