@@ -98,7 +98,6 @@ Alterar os dados de Serviços de um assinante: [**Alteração de Dados de Servi�
 Ativar o voicemail de um assinante: [**Ativar Voicemail do Assinante**](https://github.com/sippulse/soapapi/wiki/activateVoicemail)
 
 Desativar o voicemail de um assinante: [**Desativar Voicemail do Assinante**](https://github.com/sippulse/soapapi/wiki/blockVoicemail)
-Desativar o voicemail de um assinante: Desativar Voicemail do Assinante
 
 Adicionar um alias a um assinante: [**Adicionar Alias de Assinante**](https://github.com/sippulse/soapapi/wiki/insertDBAliases)
 
