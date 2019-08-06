@@ -1,4 +1,4 @@
-Ativar um assinante: Ativar Assinantes
+Ativar um assinante: Subscriber
 
 URL de Serviço
 
