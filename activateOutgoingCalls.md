@@ -1,4 +1,4 @@
-Ativar a execução de chamadas: Ativar Execução de Chamadas
+Ativar a execução de chamadas: OutgoingCalls
 
 URL de Serviço
 
