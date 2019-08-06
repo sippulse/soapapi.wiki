@@ -1,4 +1,4 @@
-Bloquear o recebimento de chamadas anônimas: Bloquear Chamadas Anônimas
+Bloquear o recebimento de chamadas anônimas: AnonymousCalls
 
 URL de Serviço
 
