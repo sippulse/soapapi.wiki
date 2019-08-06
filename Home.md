@@ -128,3 +128,5 @@ Listar os WhiteList's  associados a um assinante: [**WhiteList**](https://github
 Listar o Plano de Tarifas associados a um domínio: [**RatePlan**](https://github.com/sippulse/soapapi/wiki/listRatePlansByDomain)
 
 Incluir um Plano de Tarifas associados a um domínio: [**RatePlan**](https://github.com/sippulse/soapapi/wiki/insertRatePlan)
+
+Alterar um Plano de Tarifas associados a um domínio: [**RatePlan**](https://github.com/sippulse/soapapi/wiki/updateRatePlan)
