@@ -136,3 +136,5 @@ Listar as Tarifas de Venda de um domínio: [**RatesByParams**](https://github.co
 Incluir novas Tarifas de Venda (em lote) em um domínio: [**Rate**](https://github.com/sippulse/soapapi/wiki/insertRates)
 
 Excluir uma Tarifa de Venda: [**Rate**](https://github.com/sippulse/soapapi/wiki/removeRate)
+
+Excluir todas as Tarifas de Venda associadas a um RateId: [**AllRatesByRateId**](https://github.com/sippulse/soapapi/wiki/removeAllRatesByRateId)
