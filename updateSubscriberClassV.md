@@ -1,4 +1,4 @@
-Alterar os dados de Classe V de um assinante: Alteração de Dados Classe V do Assinante
+Alterar os dados de Classe V de um assinante: SubscriberClassV
 
 URL de Serviço
 
