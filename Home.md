@@ -152,3 +152,5 @@ Autenticar um assinante: [**Authenticate**](https://github.com/sippulse/soapapi/
 Trocar a senha de um assinante: [**CustomerPassword**](https://github.com/sippulse/soapapi/wiki/changeCustomerPassword)
 
 Recuperar o crédito atual de um assinante: [**CustomerCredit**](https://github.com/sippulse/soapapi/wiki/retrieveCustomerCredit)
+
+Listar os registros de um assinante: [**UserLocations**](https://github.com/sippulse/soapapi/wiki/listUserLocations)
