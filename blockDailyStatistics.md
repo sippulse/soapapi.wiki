@@ -1,4 +1,4 @@
-Bloquear o recurso de geração de estatísticas diárias: Bloquear Geração de Estatísticas Diárias
+Bloquear o recurso de geração de estatísticas diárias: DailyStatistics
 
 URL de Serviço
 
