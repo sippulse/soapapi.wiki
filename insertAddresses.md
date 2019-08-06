@@ -1,4 +1,4 @@
-Inserir as autenticações por IP: Addresses
+Inserir as autenticações por IP de um assinante: Addresses
 
 URL de Serviço
 
