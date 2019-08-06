@@ -21,8 +21,6 @@ Exemplo de código: [**Here**](https://github.com/sippulse/soapapi/blob/master/p
 
 Inserir Número Entrante (DID): [**DidWS**](https://github.com/sippulse/soapapi/wiki/InserirDidWS)
 
-Adicionar Alias de Assinante (DBAliases): [**DBAliases**](https://github.com/sippulse/soapapi/wiki/insertDBAliases)
-
 Incluir uma nova Revenda (Reseller): [**Reseller**](https://github.com/sippulse/soapapi/wiki/insertReseller)
 
 Incluir um novo número na whitelist: [**WhiteList**](https://github.com/sippulse/soapapi/wiki/insertWhiteList)
@@ -100,3 +98,8 @@ Alterar os dados de Serviços de um assinante: [**Alteração de Dados de Servi�
 Ativar o voicemail de um assinante: [**Ativar Voicemail do Assinante**](https://github.com/sippulse/soapapi/wiki/activateVoicemail)
 
 Desativar o voicemail de um assinante: [**Desativar Voicemail do Assinante**](https://github.com/sippulse/soapapi/wiki/blockVoicemail)
+Desativar o voicemail de um assinante: Desativar Voicemail do Assinante
+
+Adicionar um alias a um assinante: [**Adicionar Alias de Assinante**](https://github.com/sippulse/soapapi/wiki/insertDBAliases)
+
+Remover um alias a um assinante: [**Remover Alias de Assinante**](https://github.com/sippulse/soapapi/wiki/deleteDBAliases)
