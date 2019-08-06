@@ -1,4 +1,4 @@
-Desativar a execução de chamadas: Desativar Execução de Chamadas
+Desativar a execução de chamadas: OutgoingCalls
 
 URL de Serviço
 
