@@ -1,4 +1,4 @@
-Incluir um assinante: Incluir Novos Assinantes
+Incluir um assinante: Subscriber
 
 URL de Serviço
 
