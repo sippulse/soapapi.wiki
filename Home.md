@@ -116,3 +116,5 @@ Listar os DID's disponíveis: [**AvailablesNumbers**](https://github.com/sippuls
 Incluir uma nova Revenda: [**Reseller**](https://github.com/sippulse/soapapi/wiki/insertReseller)
 
 Excluir uma Revenda: [**Reseller**](https://github.com/sippulse/soapapi/wiki/deleteReseller)
+
+Listar as Revendas de um domínio: [**ByDomain**](https://github.com/sippulse/soapapi/wiki/listByDomain)
