@@ -1,4 +1,4 @@
-Consultar saldo de um assinante: Consultar Saldo do Assinante
+Consultar saldo de um assinante: Credit
 
 URL de Serviço
 
