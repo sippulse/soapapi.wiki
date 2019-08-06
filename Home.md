@@ -160,3 +160,5 @@ Remover um registro permanente para um assinante: [**UserLocation**](https://git
 Listar as autenticações por IP de um assinante: [**Addresses**](https://github.com/sippulse/soapapi/wiki/listAddresses)
 
 Inserir as autenticações por IP de um assinante: [**Addresses**](https://github.com/sippulse/soapapi/wiki/insertAddresses)
+
+Alterar autenticações por IP de um assinante: [**Addresses**](https://github.com/sippulse/soapapi/wiki/updateAddresses)
