@@ -1,4 +1,4 @@
-Desativar o voicemail de um assinante: Desativar Voicemail do Assinante
+Desativar o voicemail de um assinante: Voicemail
 
 URL de Serviço
 
