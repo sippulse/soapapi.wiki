@@ -1,4 +1,4 @@
-Trocar a senha de um assinante: Trocar senha de Assinantes
+Trocar a senha de um assinante: Password
 
 URL de Serviço
 
