@@ -124,3 +124,5 @@ Mostrar saldo de uma revenda: [**ResellerCredit**](https://github.com/sippulse/s
 Incluir um novo número na whitelist do assinante: [**WhiteList**](https://github.com/sippulse/soapapi/wiki/insertWhiteList)
 
 Excluir um número da lista whitelist do assinante: [**WhiteList**](https://github.com/sippulse/soapapi/wiki/deleteWhiteList)
+
+Listar os WhiteList's  associados a um assinante: [**WhiteList**](https://github.com/sippulse/soapapi/wiki/listWhiteList)
