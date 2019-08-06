@@ -19,8 +19,6 @@ Inserir usuário: [**SubscriberWS**](https://github.com/sippulse/soapapi/wiki/In
 
 Exemplo de código: [**Here**](https://github.com/sippulse/soapapi/blob/master/python3-code/api_insert_subscriber.py)
 
-Excluir uma Tarifa de Venda: [**Rate**](https://github.com/sippulse/soapapi/wiki/insertRates)
-
 Listar as autenticações por IP: [**Addresses**](https://github.com/sippulse/soapapi/wiki/insertAddresses)
 
 Inserir um novo huntgroup: [**HuntGroups**](https://github.com/sippulse/soapapi/wiki/insertHuntGroups)
@@ -134,3 +132,7 @@ Alterar um Plano de Tarifas associados a um domínio: [**RatePlan**](https://git
 Remover um Plano de Tarifas associados a um domínio: [**RatePlan**](https://github.com/sippulse/soapapi/wiki/removeRatePlan)
 
 Listar as Tarifas de Venda de um domínio: [**RatesByParams**](https://github.com/sippulse/soapapi/wiki/listRatesByParams)
+
+Incluir novas Tarifas de Venda (em lote) em um domínio: [**Rate**](https://github.com/sippulse/soapapi/wiki/insertRates)
+
+Excluir uma Tarifa de Venda: [**Rate**](https://github.com/sippulse/soapapi/wiki/removeRate)
