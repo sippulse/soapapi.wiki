@@ -176,3 +176,5 @@ Objeto UserPrincipal: [**Atributos**](https://github.com/sippulse/soapapi/wiki/U
 Objeto SubscriberBillingInfoDTO: [**Atributos**](https://github.com/sippulse/soapapi/wiki/SubscriberBillingInfoDTO)
 
 Objeto SubscriberClassVDTO: [**Atributos**](https://github.com/sippulse/soapapi/wiki/SubscriberClassVDTO)
+
+Objeto SubscriberServicesDTO: [**Atributos**](https://github.com/sippulse/soapapi/wiki/SubscriberServicesDTO)
