@@ -178,3 +178,5 @@ Objeto SubscriberBillingInfoDTO: [**Atributos**](https://github.com/sippulse/soa
 Objeto SubscriberClassVDTO: [**Atributos**](https://github.com/sippulse/soapapi/wiki/SubscriberClassVDTO)
 
 Objeto SubscriberServicesDTO: [**Atributos**](https://github.com/sippulse/soapapi/wiki/SubscriberServicesDTO)
+
+Objeto RateDTO: [**Atributos**](https://github.com/sippulse/soapapi/wiki/RateDTO)
