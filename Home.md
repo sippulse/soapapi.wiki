@@ -170,3 +170,5 @@ Inserir um novo huntgroup: [**HuntGroups**](https://github.com/sippulse/soapapi/
 Alterar um huntgroup: [**HuntGroups**](https://github.com/sippulse/soapapi/wiki/updateHuntGroups)
 
 Excluir um huntgroup: [**HuntGroups**](https://github.com/sippulse/soapapi/wiki/removeHuntGroup)
+
+UserPrincipal 
