@@ -168,3 +168,5 @@ Listar os huntgroups associados a um domínio: [**HuntGroups**](https://github.c
 Inserir um novo huntgroup: [**HuntGroups**](https://github.com/sippulse/soapapi/wiki/insertHuntGroups)
 
 Alterar um huntgroup: [**HuntGroups**](https://github.com/sippulse/soapapi/wiki/updateHuntGroups)
+
+Excluir um huntgroup: [**HuntGroups**](https://github.com/sippulse/soapapi/wiki/removeHuntGroup)
