@@ -166,3 +166,5 @@ Excluir autenticações por IP de um assinante: [**Addresses**](https://github.c
 Listar os huntgroups associados a um domínio: [**HuntGroups**](https://github.com/sippulse/soapapi/wiki/listHuntGroups)
 
 Inserir um novo huntgroup: [**HuntGroups**](https://github.com/sippulse/soapapi/wiki/insertHuntGroups)
+
+Alterar um huntgroup: [**HuntGroups**](https://github.com/sippulse/soapapi/wiki/updateHuntGroups)
