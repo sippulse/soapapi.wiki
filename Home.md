@@ -171,4 +171,5 @@ Alterar um huntgroup: [**HuntGroups**](https://github.com/sippulse/soapapi/wiki/
 
 Excluir um huntgroup: [**HuntGroups**](https://github.com/sippulse/soapapi/wiki/removeHuntGroup)
 
-UserPrincipal 
+Objeto UserPrincipal: [**Atributos**](https://github.com/sippulse/soapapi/wiki/UserPrincipal)
+
