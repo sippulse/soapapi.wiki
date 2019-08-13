@@ -19,8 +19,6 @@ Inserir usuário: [**SubscriberWS**](https://github.com/sippulse/soapapi/wiki/In
 
 Exemplo de código: [**Here**](https://github.com/sippulse/soapapi/blob/master/python3-code/api_insert_subscriber.py)
 
-Inserir um novo huntgroup: [**HuntGroups**](https://github.com/sippulse/soapapi/wiki/insertHuntGroups)
-
 Listar os domínios ativos: [**DomainWS**](https://github.com/sippulse/soapapi/wiki/listDomains)
 
 Listar os profiles associados a um domínio: [**ProfileWS**](https://github.com/sippulse/soapapi/wiki/listProfilesByDomain)
@@ -164,3 +162,7 @@ Inserir as autenticações por IP de um assinante: [**Addresses**](https://githu
 Alterar autenticações por IP de um assinante: [**Addresses**](https://github.com/sippulse/soapapi/wiki/updateAddresses)
 
 Excluir autenticações por IP de um assinante: [**Addresses**](https://github.com/sippulse/soapapi/wiki/removeAddresses)
+
+Listar os huntgroups associados a um domínio: [**HuntGroups**](https://github.com/sippulse/soapapi/wiki/listHuntGroups)
+
+Inserir um novo huntgroup: [**HuntGroups**](https://github.com/sippulse/soapapi/wiki/insertHuntGroups)
