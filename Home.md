@@ -174,3 +174,5 @@ Excluir um huntgroup: [**HuntGroups**](https://github.com/sippulse/soapapi/wiki/
 Objeto UserPrincipal: [**Atributos**](https://github.com/sippulse/soapapi/wiki/UserPrincipal)
 
 Objeto SubscriberBillingInfoDTO: [**Atributos**](https://github.com/sippulse/soapapi/wiki/SubscriberBillingInfoDTO)
+
+Objeto SubscriberServicesDTO: [**Atributos**](https://github.com/sippulse/soapapi/wiki/SubscriberClassVDTO)
