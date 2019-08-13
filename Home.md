@@ -162,3 +162,5 @@ Listar as autenticações por IP de um assinante: [**Addresses**](https://github
 Inserir as autenticações por IP de um assinante: [**Addresses**](https://github.com/sippulse/soapapi/wiki/insertAddresses)
 
 Alterar autenticações por IP de um assinante: [**Addresses**](https://github.com/sippulse/soapapi/wiki/updateAddresses)
+
+Excluir autenticações por IP de um assinante: [**Addresses**](https://github.com/sippulse/soapapi/wiki/removeAddresses)
